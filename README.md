@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/chiperdm/wifitop/actions/workflows/ci.yml"><img src="https://github.com/chiperdm/wifitop/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/chiperdm/wifitop/releases"><img src="https://img.shields.io/github/v/release/chiperdm/wifitop?style=flat-square&color=3DDC97" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3DDC97?style=flat-square" alt="MIT"></a>
   <img src="https://img.shields.io/badge/rust-2024-8B7CF6?style=flat-square&logo=rust&logoColor=white" alt="Rust 2024">
   <img src="https://img.shields.io/badge/platform-Linux-0B0F14?style=flat-square&logo=linux&logoColor=white" alt="Linux">
