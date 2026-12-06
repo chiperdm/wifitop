@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=wifitop
+GenericName=LAN cockpit
+Comment=Traffic monitor and local network devices
+Exec=wifitop-gui
+Icon=network-wireless
+Terminal=false
+Categories=Network;
+Keywords=wifi;lan;network;traffic;devices;
+StartupNotify=true

@@ -1,0 +1,5 @@
+/target
+/devices.csv
+/history.tsv
+*.log
+.DS_Store

@@ -1,0 +1,28 @@
+[package]
+name = "wifitop"
+version = "0.3.0"
+edition = "2024"
+description = "LAN cockpit for Linux: live Wi-Fi traffic, device discovery, mDNS types, history and alerts"
+license = "MIT"
+authors = ["Darumen"]
+repository = "https://github.com/chiperdm/wifitop"
+homepage = "https://github.com/chiperdm/wifitop"
+readme = "README.md"
+keywords = ["wifi", "lan", "network", "monitor", "traffic"]
+categories = ["command-line-utilities", "network-programming"]
+
+[dependencies]
+eframe = { version = "0.31", optional = true, default-features = false, features = ["glow", "x11", "default_fonts"] }
+
+[features]
+default = []
+gui = ["dep:eframe"]
+
+[[bin]]
+name = "wifitop"
+path = "src/main.rs"
+
+[[bin]]
+name = "wifitop-gui"
+path = "src/bin/wifitop-gui.rs"
+required-features = ["gui"]
