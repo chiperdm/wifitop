@@ -28,7 +28,7 @@
 > без логина в роутер, облака и телеметрии.
 
 <p align="center">
-  <img src="screenshot-devices.png" width="920" alt="wifitop — Devices">
+
   <br>
   <sub><b>Devices</b> — сеть, сигнал, RTT, типы устройств и история</sub>
 </p>
